@@ -1,2 +1,7 @@
 # Devops-learning
-Git - GitHub, docker, cloud 
+- Git and GitHub
+- Linux fundamentals
+- Networking
+- Docker
+- CI/CD
+- AWS and Cloud
